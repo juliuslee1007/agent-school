@@ -59,6 +59,8 @@
 
 ## 6) 업데이트 로그 (최신이 위)
 
+- 2026-03-19: Git 글로벌 `user.name`/`user.email`을 나중에 변경/삭제하는 방법 안내. 변경: `AGENTS.md`. 검증: N/A(설명).
+- 2026-03-19: Git `user.name`/`user.email` 글로벌 설정 의미(다른 저장소 영향, 로컬 우선순위) 안내. 변경: `AGENTS.md`. 검증: N/A(설명).
 - 2026-03-19: Git 원격 `origin` 추가. 변경: `AGENTS.md`. 검증: `git remote -v`.
 - 2026-03-19: `git init` 실행으로 로컬 Git 저장소 초기화. 변경: `.git/`, `AGENTS.md`. 검증: `git status --porcelain`.
 - 2026-03-19: 사용자 요청에 따라 `docs/` 폴더 내부 파일 전부 삭제(폴더는 유지). 변경: `AGENTS.md`. 검증: `Get-ChildItem docs`가 비어있음.
